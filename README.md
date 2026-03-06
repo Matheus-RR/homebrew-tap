@@ -1,6 +1,5 @@
 # Homebrew Tap for ReleaseRun
 
-[![Node.js Health](https://img.releaserun.com/badge/health/nodejs.svg)](https://releaserun.com/badges/nodejs/)
 [![npm version](https://badge.fury.io/js/releaserun.svg)](https://badge.fury.io/js/releaserun)
 
 Homebrew formulae for [ReleaseRun CLI](https://github.com/Releaserun/releaserun-cli), a free tool that scans your project for end-of-life dependencies, known CVEs, and version health issues.
