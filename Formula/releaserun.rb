@@ -1,9 +1,10 @@
 class Releaserun < Formula
   desc "Scan dependency files for EOL status, CVEs, and health grade"
   homepage "https://releaserun.com"
-  url "https://registry.npmjs.org/releaserun/-/releaserun-1.0.0.tgz"
-  sha256 "1e333af4882a14a28de589fca890631bfd598b09821d49d63f4c26dea0328aad"
+  url "https://registry.npmjs.org/releaserun/-/releaserun-1.4.0.tgz"
+  sha256 "ee21d0fd56861fffa00e5d657543b5e0a2d2a8e800ca5ec758edc5a353f67198"
   license "MIT"
+  version "1.4.0"
 
   depends_on "node"
 
@@ -18,6 +19,6 @@ class Releaserun < Formula
 
   test do
     output = shell_output("#{bin}/releaserun --version")
-    assert_match "1.0.0", output
+    assert_match "1.4.0", output
   end
 end
